@@ -100,7 +100,7 @@ glyphs), defined in `src/components/illustrations.tsx`:
   `gradientId` prop.
 - Pass a `title` prop where the illustration appears meaningfully — it
   then renders `role="img"` with a descriptive `<title>`. Without a
-  title it is `aria-hidden="true"" (decorative).
+  title it is `aria-hidden="true"` (decorative).
 
 To add an illustration for a new converter: copy one component in that
 file, keep it to simple geometric primitives (2.5px strokes, 120x120
