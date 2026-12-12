@@ -178,7 +178,7 @@ export function ConverterCard({
       </div>
 
       {/* Input row */}
-      <div className="mt-5 grid gap-3 md:grid-cols-inmax(0,1.3fr)_minmax(0,1fr)_auto_minmax(0,1fr)] md:items-center">
+      <div className="mt-5 grid gap-3 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)_auto_minmax(0,1fr)] md:items-center">
         <div>
           <label htmlFor={`${cid}-value`} className="sr-only">
             Value to convert
