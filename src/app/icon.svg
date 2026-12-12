@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="convertly-brand-icon" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.55" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="19" stroke="url(#convertly-brand-icon)" stroke-width="4"/>
+  <path d="M14 19h15m-4-4 4 4-4 4" stroke="url(#convertly-brand-icon)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 29H19m4-4-4 4 4 4" stroke="url(#convertly-brand-icon)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
