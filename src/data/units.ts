@@ -78,7 +78,7 @@ export type ConverterDef = {
   explainer: string;
   /** Three sibling converter ids linked at the bottom of the page */
   related: ConverterId[];
-};
+}
 
 export const converters: ConverterDef[] = [
   {
